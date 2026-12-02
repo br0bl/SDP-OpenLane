@@ -1,0 +1,29 @@
+Metric,final
+Flow errors,0
+Flow warnings,1
+Synthesis errors,0
+Lint errors,0
+Lint warnings,443
+Inferred latches,0
+Unmapped instances,0
+Worst setup slack,13.857375195107824
+Worst hold slack,0.03132538761495111
+Setup violations,0
+Hold violations,0
+Instance count,12396
+Instance area,121142
+Die area,234716
+Core area,218865
+Core utilization,0.553503
+Total routed wire length,340353
+Via count,71539
+Routing DRC errors,0
+Antenna violations,6
+Maximum slew violations,14
+Maximum fanout violations,10
+Maximum capacitance violations,12
+Total power,0.007896874099969864
+Worst VPWR drop,0.000713287
+Worst VGND rise,0.000733695
+KLayout DRC errors,0
+LVS errors,0
